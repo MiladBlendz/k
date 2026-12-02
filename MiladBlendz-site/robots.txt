@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://miladblendz.github.io/MiladBlendz/sitemap.xml
